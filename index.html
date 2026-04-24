@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Cronometro</title>
+</head>
+<body>
+<div class="wrapper">
+    <img src="./assets/img/relogios.jpg" alt="relogios" class="relogios">
+        <div class ="container">
+        <h1 id="display" onchange="updateDisplay()">00:00:00</h1>
+        <div id="controls">
+            <button id="start" onclick="startcron()">Start</button>
+            <button id="stop" onclick="stopcron()">Stop</button>
+            <button id="reset" onclick="resetcron()">Reset</button>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+    <script src="./script.js"></script>
+</body>
+</html>
